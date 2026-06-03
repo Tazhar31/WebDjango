@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+
+{% block title %}Galeri Foto Santri{% endblock %}
+
+{% block content %}
+        <section class="content-box">
+            <h2>🖼️ Galeri Kegiatan</h2>
+
+            <div class="gallery-grid">
+                
+                <div class="gallery-item">
+                    <img src="images/g.png" alt="Foto Close-up Diri">
+                    <p>Foto Close-up saat kegiatan di sekolah.</p>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="images/panti.jpg" alt="Kegiatan Kunjungan ke Panti Asuhan">
+                    <p>Kegiatan kunjungan ke panti asuhan</p>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="images/kegfutsal.jpg" alt="Kegiatan Futsal Bersama Teman">
+                    <p>Kegiatan eskul futsal.</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/futsal.jpg" alt="Pemainan Futsal di Lapangan Sekolah">
+                    <p>Siswa yang ikut eskul futsal</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/seragam.jpg" alt="Ba'da apel Pagi dengan Seragam Baru">
+                    <p>Potret setelah apel pagi.</p>
+                </div>
+                
+            </div>
+
+            
+        </section>
+        <section class="vid">
+            <div class="vid-box">
+                <h2>🎥 Video Kegiatan</h2>
+                <div class="video-container">
+                    <iframe class="video" width="560" height="315" src="https://www.youtube.com/embed/Dw0JP0CuMIM?si=siJlAL3UDKoU7jeV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+
+        </section>
+        <script>
+        function toggleMenu() {
+            const menu = document.getElementById('navMenu');
+            menu.classList.toggle('active');
+        }
+    </script>
+{% endblock %}
